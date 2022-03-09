@@ -1,5 +1,17 @@
 Welcome to the John NASA Asteroid Near Earth Objects wiki!
 
+#React and Bootstrap learnings
+
+I tried to just install Bootstrap
+`npm install bootstrap`
+
+but then `import { Card } from 'react-bootstrap'` didn't work.
+
+I tried `import { Card } from 'bootstrap'` but that didn't work either.
+
+used `npm install react-bootstrap` which installed fine then `import { Card } from 'react-bootstrap'` worked!
+
+
 #git commands
 
 To find .gitconfig
