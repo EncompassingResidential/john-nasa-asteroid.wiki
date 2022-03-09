@@ -1,5 +1,9 @@
 Welcome to the John NASA Asteroid Near Earth Objects wiki!
 
+[You can find my CV Resume here at Linked In www](https://www.linkedin.com/in/johntritz/)
+
+[click here for my personal Life Coach website](https://www.soberjourneycopilot.com/)
+
 # React and Bootstrap learnings
 
 I tried to just install Bootstrap
