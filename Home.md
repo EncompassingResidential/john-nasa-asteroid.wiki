@@ -4,6 +4,15 @@ Welcome to the John NASA Asteroid Near Earth Objects wiki!
 
 [click here for my personal Life Coach website](https://www.soberjourneycopilot.com/)
 
+# React code to remember
+
+```
+Spinner code
+    - www options
+    : CSS display:'none' https://til.hashrocket.com/posts/9d7e8e1a65-invisible-components-in-react-native
+    : this.setState {isActive: true} https://reactgo.com/react-show-hide-elements/
+```
+
 # React and Bootstrap learnings
 
 I tried to just install Bootstrap
